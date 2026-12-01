@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chinedu Okoro | Data Scientist Portfolio</title>
+<meta name="description" content="Portfolio of Chinedu Okoro — Data Scientist and M.S. Data Science candidate at SMU. Experience, education, skills, and projects." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="site-header">
+  <nav class="nav wrap">
+    <a href="#top" class="logo">CO</a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <!-- sun -->
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" width="20" height="20">
+          <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <!-- moon -->
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" width="20" height="20">
+          <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <a href="assets/resume.pdf" download class="btn btn-ghost btn-sm nav-resume">Résumé</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="assets/resume.pdf" download>Download Résumé</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Data Science · San Antonio, TX</span>
+        <h1>Hi, I'm <span class="accent-text">Chinedu Okoro</span>.</h1>
+        <h2 class="role-rotator">
+          <span id="role-text">Data Scientist</span><span class="cursor">|</span>
+        </h2>
+        <p class="lead">
+          I'm a Data Analyst II at the Edwards Aquifer Authority, currently pursuing an M.S. in Data Science
+          at Southern Methodist University.
+        </p>
+        <div class="btn-row">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="assets/resume.pdf" download class="btn btn-ghost">Download Résumé</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 5 18.3 5.3 18.3 5.3c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8.3 18.5H5.7V9.8h2.6v8.7zM7 8.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm11.5 9.9h-2.6v-4.5c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4v4.6h-2.6V9.8h2.5v1.2h.1c.3-.7 1.2-1.5 2.6-1.5 2.8 0 3.3 1.8 3.3 4.2v5z"/></svg>
+          </a>
+          <button class="social-link" id="copy-email" aria-label="Copy email" title="Copy email address">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <svg viewBox="0 0 420 420" class="data-graphic">
+          <circle cx="210" cy="210" r="190" class="orbit-ring"/>
+          <circle cx="210" cy="210" r="140" class="orbit-ring orbit-ring-2"/>
+          <g class="nodes">
+            <circle cx="210" cy="60" r="7"/>
+            <circle cx="350" cy="140" r="5"/>
+            <circle cx="360" cy="300" r="6"/>
+            <circle cx="230" cy="370" r="5"/>
+            <circle cx="70" cy="320" r="7"/>
+            <circle cx="55" cy="150" r="5"/>
+            <circle cx="210" cy="210" r="10" class="node-core"/>
+          </g>
+          <g class="links">
+            <line x1="210" y1="210" x2="210" y2="60"/>
+            <line x1="210" y1="210" x2="350" y2="140"/>
+            <line x1="210" y1="210" x2="360" y2="300"/>
+            <line x1="210" y1="210" x2="230" y2="370"/>
+            <line x1="210" y1="210" x2="70" y2="320"/>
+            <line x1="210" y1="210" x2="55" y2="150"/>
+          </g>
+          <g class="bars">
+            <rect x="150" y="250" width="14" height="40"/>
+            <rect x="172" y="230" width="14" height="60"/>
+            <rect x="194" y="210" width="14" height="80"/>
+            <rect x="216" y="240" width="14" height="50"/>
+            <rect x="238" y="220" width="14" height="70"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">About Me</span>
+        <h2>A little about my journey</h2>
+      </div>
+
+      <div class="about-grid reveal">
+        <div class="about-copy">
+          <p>
+            I'm a data professional who has spent the last several years moving between government, finance,
+            and public utilities — picking up SQL, Python, R, SAS, Power BI, and a handful of cloud platforms
+            along the way. What keeps me interested is the same thing in every industry: messy, real-world
+            data — sensor readings, financial records, HR records — rarely tells a clean story on its own,
+            and I like being the person who untangles it into something people can actually act on.
+          </p>
+          <p>
+            These days that means working as a Data Analyst II at the Edwards Aquifer Authority, where I
+            build forecasting and imputation models for regional water-use data, while also completing my
+            M.S. in Data Science at Southern Methodist University.
+          </p>
+        </div>
+
+        <div class="about-facts">
+          <div class="fact-row"><span class="fact-label">Location</span><span class="fact-value">San Antonio, Texas</span></div>
+          <div class="fact-row"><span class="fact-label">Status</span><span class="fact-value">M.S. Data Science Candidate @ SMU</span></div>
+          <div class="fact-row"><span class="fact-label">Focus</span><span class="fact-value">Data Analytics &amp; Machine Learning</span></div>
+          <div class="fact-row"><span class="fact-label">Email</span><span class="fact-value">cmokoro4@gmail.com</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Professional Experience</span>
+        <h2>Where I've worked</h2>
+      </div>
+
+      <div class="timeline reveal">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>Data Analyst II</h3>
+              <span class="timeline-date">April 2024 – Current</span>
+            </div>
+            <p class="timeline-org">Edwards Aquifer Authority</p>
+            <ul class="fact-list">
+              <li>Led an enterprise AI initiative evaluating and deploying Claude (Anthropic) for the Data Management department, driving adoption across 20+ staff.</li>
+              <li>Built Python (pandas, scikit-learn) regression and interpolation models to impute missing sensor readings and improve historical dataset completeness.</li>
+              <li>Engineered seasonal, lag, and weather features from SQL Server meter data and NWS climate records to forecast regional water-use patterns.</li>
+              <li>Led a historical migration of 25+ years of water-level data and built Power BI dashboards delivering weekly reports to executives and the board.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>Database Engineer (Contract)</h3>
+              <span class="timeline-date">May 2023 – Dec 2023</span>
+            </div>
+            <p class="timeline-org">Randstad USA · Project with Education Service Center – 20</p>
+            <ul class="fact-list">
+              <li>Led the migration of legacy MySQL and SQL Server databases to PostgreSQL, improving query performance by 72%.</li>
+              <li>Designed and built Python/SQL ETL processes to move data between systems while preserving integrity.</li>
+              <li>Automated file transfers over SFTP/FTP and PowerShell-scripted jobs across multiple database servers.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>Data Support Engineer</h3>
+              <span class="timeline-date">Jun 2021 – May 2023</span>
+            </div>
+            <p class="timeline-org">JPMorgan Chase &amp; Co.</p>
+            <ul class="fact-list">
+              <li>Migrated critical financial datasets from SQL Server to Snowflake with SSIS, improving scalability and reporting speed.</li>
+              <li>Wrote complex SQL (functions, indexes, views, materialized views) to streamline ETL and data-processing workflows.</li>
+              <li>Partnered with risk, compliance, and technology teams on system performance improvements.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>Data Engineering Intern</h3>
+              <span class="timeline-date">Jun 2018 – Jun 2021</span>
+            </div>
+            <p class="timeline-org">Remarkable Technology Group · Projects with U.S. Dept. of Treasury &amp; Methodist Healthcare System</p>
+            <ul class="fact-list">
+              <li>Helped optimize SQL queries and database performance, contributing to a 65% increase in query speed.</li>
+              <li>Built and tested ETL pipelines (Oracle, SQL Server, PostgreSQL, flat files) into centralized data warehouses.</li>
+              <li>Validated ingested healthcare data for accuracy and HIPAA compliance.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Education</span>
+        <h2>Academic background</h2>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>M.S. in Data Science</h3>
+              <span class="timeline-date">Expected May 2028</span>
+            </div>
+            <p class="timeline-org">Southern Methodist University</p>
+            <ul class="fact-list">
+              <li>Coursework includes applied statistical modeling, machine learning, and experimental design.</li>
+              <li>Case study project: built Naive Bayes and kNN classifiers in R/SAS to predict employee attrition (see Featured Projects).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-top">
+              <h3>B.S. in Health Science</h3>
+              <span class="timeline-date">May 2022</span>
+            </div>
+            <p class="timeline-org">University of Texas at San Antonio</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Technical Skills</span>
+        <h2>Tools of the trade</h2>
+      </div>
+
+      <div class="skills-grid reveal">
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <div class="tag-row">
+            <span class="tag">SQL</span>
+            <span class="tag">Python</span>
+            <span class="tag">R</span>
+            <span class="tag">SAS</span>
+            <span class="tag">PowerShell</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Databases &amp; Cloud</h3>
+          <div class="tag-row">
+            <span class="tag">SQL Server</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Snowflake</span>
+            <span class="tag">Oracle</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Azure</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Machine Learning &amp; AI</h3>
+          <div class="tag-row">
+            <span class="tag">Regression</span>
+            <span class="tag">KNN</span>
+            <span class="tag">Naive Bayes</span>
+            <span class="tag">Time-Series Forecasting</span>
+            <span class="tag">Generative AI/LLMs</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>BI &amp; Visualization</h3>
+          <div class="tag-row">
+            <span class="tag">Power BI</span>
+            <span class="tag">Tableau</span>
+            <span class="tag">Excel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Featured Projects</span>
+        <h2>Things I've built</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-media">
+            <svg viewBox="0 0 200 120" class="project-art"><rect width="200" height="120" rx="12"/><path d="M20 90 L60 55 L95 75 L135 35 L180 60" fill="none" stroke-width="3"/><circle cx="60" cy="55" r="4"/><circle cx="95" cy="75" r="4"/><circle cx="135" cy="35" r="4"/></svg>
+          </div>
+          <div class="project-body">
+            <h3>Employee Attrition Prediction</h3>
+            <p>
+              Built Naive Bayes and kNN classifiers in R/SAS to predict attrition for a large food-manufacturing
+              company. Identified overtime, income level, and job role as the leading drivers, and modeled the
+              financial case for a targeted retention program (est. $11.7M mid-point in annual savings).
+              Final model: 72.6% sensitivity / 72.0% specificity via repeated 10-fold cross-validation.
+            </p>
+            <div class="tag-row">
+              <span class="tag tag-sm">R</span>
+              <span class="tag tag-sm">SAS</span>
+              <span class="tag tag-sm">Naive Bayes</span>
+              <span class="tag tag-sm">kNN</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/yourusername/CaseStudy1DDS" target="_blank" rel="noopener">Code →</a>
+              <a href="#" target="_blank" rel="noopener">Video Walkthrough →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-media">
+            <svg viewBox="0 0 200 120" class="project-art"><rect width="200" height="120" rx="12"/><rect x="25" y="70" width="18" height="30"/><rect x="55" y="50" width="18" height="50"/><rect x="85" y="30" width="18" height="70"/><rect x="115" y="60" width="18" height="40"/><rect x="145" y="45" width="18" height="55"/></svg>
+          </div>
+          <div class="project-body">
+            <h3>Water-Use Forecasting &amp; Sensor Imputation</h3>
+            <p>
+              Engineered seasonal, lag, and weather features from SQL Server meter data and National Weather
+              Service climate records, then built regression and interpolation models in Python to impute
+              missing sensor readings and forecast regional water-use patterns across 60+ monitoring sites.
+            </p>
+            <div class="tag-row">
+              <span class="tag tag-sm">Python</span>
+              <span class="tag tag-sm">pandas</span>
+              <span class="tag tag-sm">scikit-learn</span>
+              <span class="tag tag-sm">SQL Server</span>
+            </div>
+            <p class="project-note">Employer project at Edwards Aquifer Authority — code not publicly available.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-media">
+            <svg viewBox="0 0 200 120" class="project-art"><rect width="200" height="120" rx="12"/><circle cx="100" cy="60" r="34" fill="none" stroke-width="3"/><circle cx="100" cy="60" r="6"/><path d="M100 26 A34 34 0 0 1 134 60" fill="none" stroke-width="3"/></svg>
+          </div>
+          <div class="project-body">
+            <h3>Legacy Database Migration &amp; ETL Modernization</h3>
+            <p>
+              Led the migration of legacy MySQL and SQL Server databases to PostgreSQL for a regional education
+              service center, designing Python/SQL ETL pipelines that preserved data integrity end-to-end and
+              improved query performance by 72%.
+            </p>
+            <div class="tag-row">
+              <span class="tag tag-sm">PostgreSQL</span>
+              <span class="tag tag-sm">SQL</span>
+              <span class="tag tag-sm">Python</span>
+              <span class="tag tag-sm">ETL</span>
+            </div>
+            <p class="project-note">Contract project via Randstad USA — confidential client work.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <div>
+          <span class="eyebrow">Get in touch</span>
+          <h2>Let's work together.</h2>
+          <p>
+            The best way to reach me is by email, or connect with me on LinkedIn or GitHub below.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:cmokoro4@gmail.com" class="btn btn-primary">cmokoro4@gmail.com</a>
+          <div class="social-row">
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 5 18.3 5.3 18.3 5.3c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8.3 18.5H5.7V9.8h2.6v8.7zM7 8.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm11.5 9.9h-2.6v-4.5c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4v4.6h-2.6V9.8h2.5v1.2h.1c.3-.7 1.2-1.5 2.6-1.5 2.8 0 3.3 1.8 3.3 4.2v5z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <p>© <span id="year"></span> Chinedu Okoro. Built with HTML, CSS &amp; JavaScript.</p>
+    <p class="footer-sub">Hosted for free on GitHub Pages.</p>
+  </div>
+</footer>
+
+<button id="back-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
